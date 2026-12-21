@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "batoken"
+version = "0.1.0"
+description = "BAToken: a certified all-atom structure language across biomolecules"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Jiyue Jiang"},
+    {name = "Yuheng Shan"},
+    {name = "Yitain Xiao"},
+    {name = "Wei Wu"},
+]
+keywords = ["structure tokenization", "all-atom", "protein", "RNA", "error certificate", "molecular editing"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pyyaml>=6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/jiangjyjy/BAToken"
+
+[project.optional-dependencies]
+model = ["torch>=2.1"]
+ligand = ["rdkit>=2023.9"]
+io = ["gemmi>=0.6"]
+physics = ["openmm>=8.1", "pdbfixer>=1.9"]
+eval = ["posebusters>=0.2"]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["batoken*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

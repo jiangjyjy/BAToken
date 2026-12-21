@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use BAToken, please cite the paper below."
+title: "BAToken"
+type: software
+license: MIT
+repository-code: "https://github.com/jiangjyjy/BAToken"
+authors:
+  - family-names: Jiang
+    given-names: Jiyue
+  - family-names: Shan
+    given-names: Yuheng
+  - family-names: Xiao
+    given-names: Yitain
+  - family-names: Wu
+    given-names: Wei
+preferred-citation:
+  type: generic
+  title: "BAToken: a certified all-atom structure language across biomolecules"
+  authors:
+    - family-names: Jiang
+      given-names: Jiyue
+    - family-names: Shan
+      given-names: Yuheng
+    - family-names: Xiao
+      given-names: Yitain
+    - family-names: Wu
+      given-names: Wei
+  year: 2027
+  url: "https://github.com/jiangjyjy/BAToken"

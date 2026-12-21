@@ -1,0 +1,48 @@
+# Table 8: code and model hyperparameters. Values marked TBD are swept in experiments.
+
+tiles:
+  residues: standard_with_variants      # 20 amino acids + protonation / modified variants from CCD
+  nucleotides: standard_and_common_modified
+  fragment_min_count: 10                # ligand fragment frequency cutoff (TBD)
+  keep_hydrogens: false
+
+codec:
+  torsion_n_base: 36                    # 10 degree base bins, as in a conformation description language
+  torsion_levels: auto                  # binary residuals until residual RMS <= auto_torsion_fraction * eps
+  auto_torsion_fraction: 0.5
+  rot_n_base: 8                         # coarse SO(3) base partition (8^3 cells), binary residuals
+  trans_half_extent: 24.0               # Angstrom; tree and interface translations
+  trans_n_base: 12                      # lattice spacing delta_0 = 4 A
+  far_half_extent: 256.0                # placement of entities without an interface
+  far_n_base: 16
+  max_levels: 24                        # k is set from epsilon by the certificate
+  tree: min_depth                       # tree depth minimised (BFS from a graph centre)
+  tree_contact_cutoff: 4.5              # A, heavy-atom contact for tile-graph edges
+  interface_cutoff: 5.0                 # A, contact threshold; one relative transform per contact
+  max_tiles: 16384
+  max_entities: 64
+
+world_model:
+  architecture: decoder_only_transformer
+  context: full_structure
+  d_model: 512
+  n_layers: 8
+  n_heads: 8
+  d_ff: 2048
+  dropout: 0.1
+  max_len: 16384
+
+evaluation:
+  seeds: 3
+  bootstrap_resamples: 10000
+  tolerances: [2.0, 1.0, 0.5, 0.25, 0.1]
+  held_out_actions: [partner_arrival]   # actions held out by type (TBD)
+
+data:                                   # Table 7
+  protein_train: CATH domains
+  protein_test: [CASP14, CASP15]
+  rna: RNA3DB structurally dissimilar splits
+  dna_and_complexes: PDB
+  ligand: GEOM
+  binding: PLINDER
+  validity: PoseBusters

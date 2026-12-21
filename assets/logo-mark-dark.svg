@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="BAToken">
+<title>BAToken</title>
+<g transform="translate(0,0) scale(1.0)">
+<path d="M64.00,12.00 L18.97,38.00 L18.97,90.00 L64.00,116.00 L109.03,90.00 L109.03,38.00 Z" fill="#1B2040" stroke="#8F99EE" stroke-width="6" stroke-linejoin="round"/>
+<rect x="64" y="39.0" width="25.0" height="25.0" fill="#2BA287" opacity="0.25"/>
+<rect x="64" y="51.5" width="12.5" height="12.5" fill="#2BA287"/>
+<line x1="64" y1="39.0" x2="64" y2="89.0" stroke="#8F99EE" stroke-width="2.6" opacity="0.6"/>
+<line x1="39.0" y1="64" x2="89.0" y2="64" stroke="#8F99EE" stroke-width="2.6" opacity="0.6"/>
+<rect x="39.0" y="39.0" width="50" height="50" rx="3.5" fill="none" stroke="#8F99EE" stroke-width="3.6"/>
+<circle cx="70.25" cy="57.75" r="3.6" fill="#1B2040"/>
+<circle cx="70.25" cy="57.75" r="2.4" fill="#E2625A"/>
+<circle cx="64.00" cy="12.00" r="8.5" fill="#6F7BD6" stroke="#1B2040" stroke-width="3"/>
+<circle cx="18.97" cy="38.00" r="8.5" fill="#2BA287" stroke="#1B2040" stroke-width="3"/>
+<circle cx="18.97" cy="90.00" r="8.5" fill="#D39A35" stroke="#1B2040" stroke-width="3"/>
+<circle cx="64.00" cy="116.00" r="8.5" fill="#6F7BD6" stroke="#1B2040" stroke-width="3"/>
+<circle cx="109.03" cy="90.00" r="8.5" fill="#2BA287" stroke="#1B2040" stroke-width="3"/>
+<circle cx="109.03" cy="38.00" r="8.5" fill="#D39A35" stroke="#1B2040" stroke-width="3"/>
+</g>
+</svg>
